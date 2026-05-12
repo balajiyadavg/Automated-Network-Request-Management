@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automated Network Request Management</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Automated Network Request Management</h1>
+        <p class="subtitle">ServiceNow Based Smart Ticket System</p>
+
+        <form id="networkForm">
+
+            <input type="text" id="name" placeholder="Employee Name">
+
+            <input type="text" id="department" placeholder="Department">
+
+            <select id="issueType">
+                <option value="">Select Network Issue</option>
+                <option>WiFi Issue</option>
+                <option>VPN Access</option>
+                <option>LAN Activation</option>
+                <option>IP Address Request</option>
+                <option>Network Outage</option>
+            </select>
+
+            <select id="priority">
+                <option value="">Select Priority</option>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+
+            <textarea id="description" rows="5" placeholder="Describe Your Issue"></textarea>
+
+            <button type="submit">Submit Request</button>
+
+        </form>
+
+        <div id="output"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
